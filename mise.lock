@@ -231,50 +231,50 @@ url_api = "https://api.github.com/repos/suzuki-shunsuke/ghalint/releases/assets/
 provenance = "cosign"
 
 [[tools."aqua:trufflesecurity/trufflehog"]]
-version = "3.100.1"
+version = "3.100.2"
 backend = "aqua:trufflesecurity/trufflehog"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.linux-arm64"]
-checksum = "sha256:017b4f2124199c164579caff85c07839be1c79f6e5908b0f1dd3bccc775c6452"
+checksum = "sha256:50c31206b9a4e8db118b673af3085d5b4d326d73e472219232724bf0a2685a63"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081838"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622621"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.linux-arm64-musl"]
-checksum = "sha256:017b4f2124199c164579caff85c07839be1c79f6e5908b0f1dd3bccc775c6452"
+checksum = "sha256:50c31206b9a4e8db118b673af3085d5b4d326d73e472219232724bf0a2685a63"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081838"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622621"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.linux-x64"]
-checksum = "sha256:b2460688116f29ce33f1afe16d14fef3fa3db928e74ba55a6c9fed392c60ad69"
+checksum = "sha256:95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081833"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622615"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.linux-x64-musl"]
-checksum = "sha256:b2460688116f29ce33f1afe16d14fef3fa3db928e74ba55a6c9fed392c60ad69"
+checksum = "sha256:95768c11ecada399e88df145e9ea00fee3a83f473a63498892b492b168b06ee6"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081833"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622615"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.macos-arm64"]
-checksum = "sha256:baf7600403c029adcaabbc7efd262c5e26b7c654fb88d7334eb56682aaa2f000"
+checksum = "sha256:a80f1a5414c21d37ca9d3a02db71f5a104e6e0107e2214caed75136475a8786c"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081997"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622617"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.macos-x64"]
-checksum = "sha256:928cb350c72861077e1e05cca1570513418c54ad22a4fd61141f9fc97634c62f"
+checksum = "sha256:abd5a73baabf48339625fcda60c460db47947614248ef6042e21fa48498cb0fe"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784082013"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622980"
 
 [tools."aqua:trufflesecurity/trufflehog"."platforms.windows-x64"]
-checksum = "sha256:c09bf4660d3d38adb270932bb5cd58ee572867b315cf70dccfe3d217654016ea"
+checksum = "sha256:f36a5a58cb39741ada5f0d972a947a1efc5c9574bde2e0a6b4e4de609eee3e6c"
 checksum_source = "mise-versions"
-url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_windows_amd64.tar.gz"
-url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/784081840"
+url = "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_amd64.tar.gz"
+url_api = "https://api.github.com/repos/trufflesecurity/trufflehog/releases/assets/896622943"
 
 [[tools."aqua:zizmorcore/zizmor"]]
 version = "1.33.1"
