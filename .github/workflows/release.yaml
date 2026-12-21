@@ -30,7 +30,7 @@ jobs:
       # run the pull_request checks and the tag must run publish.yaml.
       - name: Generate token
         id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.GH_APP_CLIENT_ID_RELEASE_PLEASE }}
           private-key: ${{ secrets.GH_APP_PKEY_RELEASE_PLEASE }}
