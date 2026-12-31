@@ -7,7 +7,7 @@ go = "1.27.5"
 "aqua:betterleaks/betterleaks" = "1.10.1"
 "aqua:trufflesecurity/trufflehog" = "3.101.0"
 "aqua:jqlang/jq" = "1.8.2"
-"npm:oxfmt" = "0.84.0"
+"npm:oxfmt" = "0.85.0"
 
 [settings]
 lockfile = true
